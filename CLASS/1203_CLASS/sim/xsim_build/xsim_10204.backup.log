@@ -1,0 +1,61 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Dec  3 14:17:10 2026
+# Process ID: 10204
+# Current directory: D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/sim/xsim_build
+# Command line: xsim.exe -source {xsim.dir/sim/xsim_script.tcl}
+# Log file: D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/sim/xsim_build/xsim.log
+# Journal file: D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/sim/xsim_build\xsim.jou
+#-----------------------------------------------------------
+start_gui
+source xsim.dir/sim/xsim_script.tcl
+# set_param project.enableReportConfiguration 0
+# load_feature core
+# current_fileset
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2020.2/data/ip'.
+current_fileset: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 1226.617 ; gain = 0.000
+# xsim {sim} -autoloadwcfg -tclbatch {wave.tcl}
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source wave.tcl
+## proc xsv_add_waves {} {
+##   set duts {}
+##   foreach s [get_scopes /tb_RV32I_TOP/*] {
+##     if {[regexp -nocase {dut} [file tail $s]]} { lappend duts $s }
+##   }
+##   if {[llength $duts] > 0} {
+##     foreach s $duts {
+##       if {[llength $duts] > 1} { add_wave_divider [file tail $s] }
+##       catch {add_wave $s}
+##     }
+##     return
+##   }
+##   catch {add_wave /tb_RV32I_TOP}
+##   foreach s [get_scopes /tb_RV32I_TOP/*] {
+##     if {[llength [get_objects $s/*]] == 0} continue
+##     add_wave_divider [file tail $s]
+##     catch {add_wave $s}
+##   }
+## }
+## proc rl {} {
+##   set bin {C:/Xilinx/Vivado/2020.2/bin}
+##   catch {save_wave_config xsv.wcfg}
+##   catch {close_sim -force}
+##   puts "rl: compile"
+##   if {[catch {exec -ignorestderr $bin/xvlog.bat -sv -L uvm {D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/sim/tb_RV32I_TOP.sv} {D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/rv32i_pkg.sv} {D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_TOP.sv} {D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_CPU.sv} {D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/INSTRUCTION_MEM.sv}} m]} { puts $m; puts "rl: compile FAIL (xvlog.log)"; return }
+##   puts "rl: elaborate"
+##   if {[catch {exec -ignorestderr $bin/xelab.bat tb_RV32I_TOP -L uvm -timescale 1ns/1ps -s sim -debug typical} m]} { puts $m; puts "rl: elaborate FAIL (elaborate.log)"; return }
+##   xsim sim
+##   if {![file exists xsv.wcfg] || [catch {open_wave_config xsv.wcfg}]} { xsv_add_waves }
+##   log_wave -recursive *
+##   run all
+##   puts "rl: done"
+## }
+## file delete -force xsv.wcfg
+## log_wave -recursive *
+## xsv_add_waves
+## run all

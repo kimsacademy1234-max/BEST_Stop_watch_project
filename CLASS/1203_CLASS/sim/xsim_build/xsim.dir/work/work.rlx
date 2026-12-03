@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/INSTRUCTION_MEM.sv,1796275024,systemVerilog,,,,INSTRUCTION_MEM,,uvm,,,,,,
+D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_CPU.sv,1796281830,systemVerilog,,D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/INSTRUCTION_MEM.sv,,RV32I_CPU;alu;control_unit;data_path;mux2x1;pc_alu;pc_register;program_counter;register_file,,uvm,,,,,,
+D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_TOP.sv,1796274856,systemVerilog,,D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_CPU.sv,,RV32I_TOP,,uvm,,,,,,
+D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/rv32i_pkg.sv,1796281607,systemVerilog,D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/INSTRUCTION_MEM.sv;D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_CPU.sv;D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/sim/tb_RV32I_TOP.sv,D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_TOP.sv,,rv32i_pkg,,uvm,,,,,,
+D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/sim/tb_RV32I_TOP.sv,1796280176,systemVerilog,D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/INSTRUCTION_MEM.sv;D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_CPU.sv;D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/RV32I_TOP.sv,D:/26_AI_CAMP_2/System_Verilog/system_verilog/cpu_project/rtl/rv32i_pkg.sv,,$unit_tb_RV32I_TOP_sv;tb_RV32I_TOP,,uvm,,,,,,
