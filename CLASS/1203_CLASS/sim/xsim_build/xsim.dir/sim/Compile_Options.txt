@@ -1,1 +1,0 @@
-"tb_RV32I_TOP" -L "uvm" -timescale "1ns/1ps" -s "sim" -debug "typical" 
