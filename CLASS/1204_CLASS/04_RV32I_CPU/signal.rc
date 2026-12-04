@@ -1,0 +1,398 @@
+Magic 271485
+Revision Verdi_W-2024.09-SP2
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 0 1699 898 189 65
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/home/hedu20/Ahnsung/systemverilog/04_RV32I_CPU/novas.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 0.000000 151500.000000
+cursor 125000.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 0
+; marker line index
+markerPos 314
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "DUT"
+activeDirFile "" "/home/hedu20/Ahnsung/systemverilog/04_RV32I_CPU/novas.fsdb"
+addSignal -h 15 /tb_RV32I_TOP/clk
+addSignal -h 15 -holdScope rst
+addGroup "Control_unit"
+addSignal -h 15 -UNSIGNED /tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/opcode[6:0]
+addSignal -h 15 -UNSIGNED /tb_RV32I_TOP/DUT/U_DATA_MEMORY/s_func3[2:0]
+addSignal -h 15 -UNSIGNED -HEX /tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func3[2:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope func7[6:0]
+addSignal -h 15 -holdScope write_en
+addGroup "DATA_PATH"
+addSignal -h 15 -UNSIGNED /tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/WA[4:0]
+addSignal -h 15 -UNSIGNED -holdScope RA1[4:0]
+addSignal -h 15 -UNSIGNED -holdScope RA2[4:0]
+addGroup "PC_COUNTER"
+addSignal -h 15 -UNSIGNED -UDEC /tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/U_PC_COUNT/pc[31:0]
+addGroup "REGISTER_FILE" -e FALSE
+addSignal -expanded -h 15 /tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register[0:31]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[0][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[1][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[2][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[3][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[4][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[5][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[6][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[7][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[8][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[9][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[10][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[11][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[12][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[13][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[14][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[15][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[16][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[17][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[18][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[19][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[20][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[21][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[22][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[23][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[24][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[25][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[26][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[27][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[28][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[29][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[30][31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope register[31][31:0]
+addGroup "ALU"
+addSignal -h 15 -UNSIGNED -HEX /tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_0[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope alu_1[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope alu_result[31:0]
+addGroup "DATA_MEMORY"
+addSignal -h 15 -UNSIGNED -UDEC /tb_RV32I_TOP/DUT/U_DATA_MEMORY/daddr[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope dwdata[31:0]
+addSignal -h 15 -holdScope dwe
+addSignal -h 15 -UNSIGNED -HEX -holdScope itype[2:0]
+addSignal -expanded -h 15 -holdScope data_mem[0:255]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[0][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[1][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[2][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[3][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[4][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[5][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[6][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[7][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[8][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[9][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[10][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[11][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[12][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[13][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[14][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[15][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[16][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[17][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[18][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[19][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[20][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[21][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[22][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[23][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[24][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[25][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[26][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[27][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[28][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[29][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[30][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[31][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[32][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[33][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[34][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[35][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[36][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[37][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[38][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[39][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[40][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[41][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[42][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[43][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[44][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[45][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[46][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[47][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[48][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[49][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[50][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[51][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[52][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[53][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[54][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[55][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[56][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[57][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[58][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[59][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[60][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[61][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[62][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[63][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[64][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[65][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[66][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[67][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[68][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[69][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[70][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[71][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[72][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[73][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[74][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[75][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[76][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[77][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[78][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[79][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[80][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[81][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[82][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[83][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[84][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[85][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[86][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[87][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[88][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[89][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[90][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[91][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[92][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[93][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[94][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[95][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[96][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[97][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[98][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[99][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[100][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[101][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[102][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[103][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[104][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[105][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[106][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[107][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[108][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[109][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[110][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[111][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[112][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[113][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[114][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[115][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[116][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[117][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[118][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[119][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[120][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[121][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[122][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[123][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[124][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[125][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[126][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[127][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[128][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[129][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[130][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[131][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[132][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[133][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[134][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[135][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[136][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[137][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[138][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[139][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[140][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[141][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[142][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[143][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[144][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[145][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[146][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[147][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[148][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[149][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[150][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[151][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[152][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[153][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[154][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[155][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[156][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[157][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[158][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[159][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[160][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[161][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[162][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[163][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[164][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[165][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[166][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[167][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[168][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[169][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[170][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[171][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[172][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[173][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[174][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[175][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[176][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[177][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[178][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[179][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[180][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[181][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[182][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[183][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[184][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[185][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[186][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[187][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[188][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[189][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[190][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[191][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[192][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[193][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[194][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[195][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[196][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[197][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[198][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[199][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[200][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[201][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[202][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[203][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[204][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[205][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[206][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[207][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[208][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[209][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[210][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[211][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[212][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[213][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[214][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[215][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[216][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[217][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[218][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[219][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[220][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[221][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[222][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[223][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[224][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[225][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[226][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[227][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[228][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[229][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[230][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[231][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[232][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[233][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[234][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[235][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[236][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[237][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[238][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[239][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[240][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[241][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[242][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[243][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[244][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[245][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[246][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[247][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[248][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[249][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[250][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[251][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[252][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[253][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[254][7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope data_mem[255][7:0]
+addGroup "ALU_SRC_MUX"
+addSignal -h 15 -UNSIGNED -HEX /tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX/mux_out[31:0]
+addSignal -h 15 -holdScope sel
+addGroup "G9"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/home/hedu20/Ahnsung/systemverilog/04_RV32I_CPU/novas.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/tb_RV32I_TOP"
+"/tb_RV32I_TOP/DUT"
+"/tb_RV32I_TOP/DUT/RV32I_CPU"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH"
+"/tb_RV32I_TOP/DUT/U_DATA_MEMORY"
+
+SCOPE_LIST_BEGIN
+"/tb_RV32I_TOP"
+"/tb_RV32I_TOP/DUT"
+"/tb_RV32I_TOP/DUT/INSTRUCTION_MEM"
+"/tb_RV32I_TOP/DUT/RV32I_CPU"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/U_PC_COUNT"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU"
+"/tb_RV32I_TOP/DUT/U_DATA_MEMORY"
+"/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+

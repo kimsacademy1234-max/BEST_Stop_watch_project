@@ -1,0 +1,1109 @@
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvOpenFile -win $_nWave1 \
+           {/home/hedu20/Ahnsung/systemverilog/04_RV32I_CPU/novas.fsdb}
+wvRestoreSignal -win $_nWave1 "signal.rc" -overWriteAutoAlias on -appendSignals \
+           on
+verdiSetActWin -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -file \
+           /home/hedu20/Ahnsung/systemverilog/04_RV32I_CPU/unknownSignals.txt
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 115906.838800 -snap {("Control_unit" 1)}
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSetPosition -win $_nWave1 {("DATA_PATH" 3)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 2)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 1)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("DATA_PATH" 0)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 1)}
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 1 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 3 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 4 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectGroup -win $_nWave1 {G7}
+wvRenameGroup -win $_nWave1 {G7} {DATA_MEMORY}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP/DUT/U_DATA_MEMORY"
+wvSetPosition -win $_nWave1 {("DATA_PATH" 7)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 7)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"DUT" \
+{/tb_RV32I_TOP/clk} \
+{/tb_RV32I_TOP/rst} \
+}
+wvAddSignal -win $_nWave1 -group {"Control_unit" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/opcode\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func7\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/write_en} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_PATH" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/WA\[4:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/daddr\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/data_mem\[0:255\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwdata\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwe} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/itype\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/s_func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA1\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA2\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"PC_COUNTER" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/U_PC_COUNT/pc\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"REGISTER_FILE" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[0:31\]} \
+}
+wvAddSignal -win $_nWave1 -group {"ALU" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_0\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_1\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_result\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_MEMORY" \
+}
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 3 4 5 6 7 )} 
+wvSetPosition -win $_nWave1 {("DATA_PATH" 7)}
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 3 4 5 6 7 )} 
+wvSetPosition -win $_nWave1 {("DATA_PATH" 3)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 4)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 5)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 6)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 8)}
+wvSetPosition -win $_nWave1 {("PC_COUNTER" 0)}
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 0)}
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 1)}
+wvSetPosition -win $_nWave1 {("ALU" 0)}
+wvSetPosition -win $_nWave1 {("ALU" 1)}
+wvSetPosition -win $_nWave1 {("ALU" 2)}
+wvSetPosition -win $_nWave1 {("ALU" 3)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvSelectGroup -win $_nWave1 {G8}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 2)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 3)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 4)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 5)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvSetPosition -win $_nWave1 {("G8" 0)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"DUT" \
+{/tb_RV32I_TOP/clk} \
+{/tb_RV32I_TOP/rst} \
+}
+wvAddSignal -win $_nWave1 -group {"Control_unit" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/opcode\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func7\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/write_en} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_PATH" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/WA\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA1\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA2\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"PC_COUNTER" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/U_PC_COUNT/pc\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"REGISTER_FILE" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[0:31\]} \
+}
+wvAddSignal -win $_nWave1 -group {"ALU" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_0\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_1\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_result\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_MEMORY" \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/daddr\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwdata\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwe} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/itype\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/s_func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/data_mem\[0:255\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G8" \
+}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 3 )} 
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 125252.686671 -snap {("DATA_MEMORY" 5)}
+wvSetCursor -win $_nWave1 115082.205164 -snap {("DATA_MEMORY" 4)}
+wvSetCursor -win $_nWave1 125435.938590 -snap {("DATA_MEMORY" 5)}
+wvSetCursor -win $_nWave1 115357.083043 -snap {("DATA_MEMORY" 4)}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 6 )} 
+wvExpandBus -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 36 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 37 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 38 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 39 )} 
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 36 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 37 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 37 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 39 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 36 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 36 )} 
+wvScrollUp -win $_nWave1 16
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 3
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 6 )} 
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvCollapseBus -win $_nWave1
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 6)}
+wvResizeWindow -win $_nWave1 -21 -21 1699 898
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectGroup -win $_nWave1 {REGISTER_FILE}
+wvSelectSignal -win $_nWave1 {( "REGISTER_FILE" 1 )} 
+wvSelectGroup -win $_nWave1 {ALU}
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSetCursor -win $_nWave1 114829.668781 -snap {("ALU" 1)}
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectGroup -win $_nWave1 {G8}
+wvSelectGroup -win $_nWave1 {G8}
+wvSelectGroup -win $_nWave1 {G8}
+wvSelectGroup -win $_nWave1 {G8}
+wvRenameGroup -win $_nWave1 {G8} {ALU_SRC_MUX}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP"
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP/DUT"
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP/DUT/RV32I_CPU"
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH"
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP/DUT/U_DATA_MEMORY"
+wvGetSignalSetScope -win $_nWave1 "/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX"
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 8)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 8)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"DUT" \
+{/tb_RV32I_TOP/clk} \
+{/tb_RV32I_TOP/rst} \
+}
+wvAddSignal -win $_nWave1 -group {"Control_unit" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/opcode\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func7\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/write_en} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_PATH" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/WA\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA1\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA2\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"PC_COUNTER" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/U_PC_COUNT/pc\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"REGISTER_FILE" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[0:31\]} \
+}
+wvAddSignal -win $_nWave1 -group {"ALU" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_0\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_1\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_result\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_MEMORY" \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/daddr\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwdata\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwe} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/itype\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/s_func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/data_mem\[0:255\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX/mux_out\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX/sel} \
+}
+wvAddSignal -win $_nWave1 -group {"ALU_SRC_MUX" \
+}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 7 8 )} 
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 8)}
+wvSelectGroup -win $_nWave1 {ALU_SRC_MUX}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 7 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 7 8 )} 
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 7)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 8)}
+wvSetPosition -win $_nWave1 {("ALU_SRC_MUX" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("ALU_SRC_MUX" 2)}
+wvSetPosition -win $_nWave1 {("ALU_SRC_MUX" 2)}
+wvSelectGroup -win $_nWave1 {ALU_SRC_MUX}
+wvSelectSignal -win $_nWave1 {( "ALU_SRC_MUX" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU_SRC_MUX" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU_SRC_MUX" 1 )} 
+wvSelectSignal -win $_nWave1 {( "REGISTER_FILE" 1 )} 
+wvSelectSignal -win $_nWave1 {( "REGISTER_FILE" 1 )} 
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 1)}
+wvExpandBus -win $_nWave1
+wvSetPosition -win $_nWave1 {("ALU_SRC_MUX" 2)}
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 33)}
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 33)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"DUT" \
+{/tb_RV32I_TOP/clk} \
+{/tb_RV32I_TOP/rst} \
+}
+wvAddSignal -win $_nWave1 -group {"Control_unit" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/opcode\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/func7\[6:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_CONTROL/write_en} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_PATH" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/WA\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA1\[4:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/RA2\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"PC_COUNTER" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/U_PC_COUNT/pc\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"REGISTER_FILE" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[0:31\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[0\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[1\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[2\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[3\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[4\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[5\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[6\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[7\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[8\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[9\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[10\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[11\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[12\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[13\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[14\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[15\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[16\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[17\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[18\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[19\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[20\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[21\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[22\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[23\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[24\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[25\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[26\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[27\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[28\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[29\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[30\]\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/REGISTER_FILE/register\[31\]\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"ALU" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_0\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_1\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/ALU/alu_result\[31:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"DATA_MEMORY" \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/daddr\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwdata\[31:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/dwe} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/itype\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/s_func3\[2:0\]} \
+{/tb_RV32I_TOP/DUT/U_DATA_MEMORY/data_mem\[0:255\]} \
+}
+wvAddSignal -win $_nWave1 -group {"ALU_SRC_MUX" \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX/mux_out\[31:0\]} \
+{/tb_RV32I_TOP/DUT/RV32I_CPU/U_DATA_PATH/MUX/sel} \
+}
+wvAddSignal -win $_nWave1 -group {"G9" \
+}
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 33)}
+wvGetSignalClose -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "REGISTER_FILE" 17 )} 
+wvScrollUp -win $_nWave1 4
+wvSelectGroup -win $_nWave1 {REGISTER_FILE}
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 10
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetPosition -win $_nWave1 {("REGISTER_FILE" 0)}
+wvResizeWindow -win $_nWave1 -21 -21 1699 898
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 1 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 3 )} 
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvCollapseGroup -win $_nWave1 "DATA_MEMORY"
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvExpandGroup -win $_nWave1 "DATA_MEMORY"
+wvCollapseGroup -win $_nWave1 "DATA_MEMORY"
+wvSelectSignal -win $_nWave1 {( "ALU" 2 )} 
+wvExpandGroup -win $_nWave1 "DATA_MEMORY"
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSelectGroup -win $_nWave1 {ALU_SRC_MUX}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 6 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 4 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 5 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 4 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 5 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 6 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 5 )} 
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 5)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 4)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 3)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 2)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 1)}
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 0)}
+wvSetPosition -win $_nWave1 {("ALU" 3)}
+wvSetPosition -win $_nWave1 {("ALU" 2)}
+wvSetPosition -win $_nWave1 {("ALU" 0)}
+wvSetPosition -win $_nWave1 {("PC_COUNTER" 1)}
+wvSetPosition -win $_nWave1 {("PC_COUNTER" 0)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 3)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 2)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 1)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 0)}
+wvSetPosition -win $_nWave1 {("Control_unit" 4)}
+wvSetPosition -win $_nWave1 {("Control_unit" 3)}
+wvSetPosition -win $_nWave1 {("Control_unit" 2)}
+wvSetPosition -win $_nWave1 {("Control_unit" 3)}
+wvSetPosition -win $_nWave1 {("Control_unit" 4)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 0)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 1)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 0)}
+wvSetPosition -win $_nWave1 {("Control_unit" 4)}
+wvSetPosition -win $_nWave1 {("Control_unit" 3)}
+wvSetPosition -win $_nWave1 {("Control_unit" 2)}
+wvSetPosition -win $_nWave1 {("Control_unit" 1)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("Control_unit" 1)}
+wvSetPosition -win $_nWave1 {("Control_unit" 2)}
+wvSelectSignal -win $_nWave1 {( "Control_unit" 3 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 3 )} 
+wvSelectSignal -win $_nWave1 {( "Control_unit" 2 )} 
+wvSaveSignal -win $_nWave1 \
+           "/home/hedu20/Ahnsung/systemverilog/04_RV32I_CPU/signal.rc"
+wvDisplayGridCount -win $_nWave1 -off
+wvCloseGetStreamsDialog -win $_nWave1
+wvAttrOrderConfigDlg -win $_nWave1 -close
+wvCloseDetailsViewDlg -win $_nWave1
+wvCloseDetailsViewDlg -win $_nWave1 -streamLevel
+wvCloseFilterColorizeDlg -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectGroup -win $_nWave1 {DATA_PATH}
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSetPosition -win $_nWave1 {("DATA_PATH" 3)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 2)}
+wvSetPosition -win $_nWave1 {("DATA_PATH" 3)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("DATA_PATH" 3)}
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_PATH" 3 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 15541.172366 -snap {("DATA_PATH" 2)}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 1 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 5 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 5 )} 
+wvSetPosition -win $_nWave1 {("DATA_MEMORY" 5)}
+wvExpandBus -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 217
+wvScrollUp -win $_nWave1 2
+wvSetCursor -win $_nWave1 132047.103978 -snap {("DATA_MEMORY" 31)}
+wvScrollDown -win $_nWave1 19
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 47 )} 
+wvScrollUp -win $_nWave1 70
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSetCursor -win $_nWave1 146213.886950 -snap {("DATA_MEMORY" 21)}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 21 )} 
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSetCursor -win $_nWave1 131729.937195 -snap {("DATA_MEMORY" 18)}
+wvSetCursor -win $_nWave1 134161.549197 -snap {("DATA_MEMORY" 22)}
+wvSetCursor -win $_nWave1 110056.873692 -snap {("DATA_MEMORY" 21)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 34
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSetCursor -win $_nWave1 98533.147244 -snap {("DATA_MEMORY" 28)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 22 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 21 )} 
+wvSetCursor -win $_nWave1 125280.879274 -snap {("DATA_MEMORY" 35)}
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 35 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 33 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 34 )} 
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 34
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 34
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 34
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 34
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 2 )} 
+wvScrollUp -win $_nWave1 38
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 34
+wvScrollDown -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "DATA_MEMORY" 21 )} 
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 34
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
